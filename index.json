@@ -1,0 +1,35 @@
+{
+  "updated": "2026-11-18T14:30-06:00",
+  "ratings": [
+    "LEGIT",
+    "SNIFF TEST",
+    "SUS",
+    "FULL CAP"
+  ],
+  "proposals": [
+    {
+      "chain": "Terra Classic",
+      "proposal": 12237,
+      "rating": "SNIFF TEST",
+      "file": "terra-classic/12237.json"
+    },
+    {
+      "chain": "Terra Classic",
+      "proposal": 12238,
+      "rating": "SUS",
+      "file": "terra-classic/12238.json"
+    },
+    {
+      "chain": "Terra",
+      "proposal": 4856,
+      "rating": "SNIFF TEST",
+      "file": "terra/4856.json"
+    },
+    {
+      "chain": "Terra",
+      "proposal": 4857,
+      "rating": "LEGIT",
+      "file": "terra/4857.json"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "chain": "Terra Classic",
+  "proposal": 12238,
+  "rating": "SUS",
+  "reason": "Wasm hash not enforced on-chain; whitelisted wallet is the proposer's",
+  "voting_ends": "2026-11-24T13:17-06:00",
+  "full_report": "https://x.com/i/status/2122841363901223375"
+}
