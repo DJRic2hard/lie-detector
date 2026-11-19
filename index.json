@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18T14:30-06:00",
+  "updated": "2026-11-19T13:00-06:00",
   "ratings": [
     "LEGIT",
     "SNIFF TEST",
@@ -18,6 +18,12 @@
       "proposal": 12238,
       "rating": "SUS",
       "file": "terra-classic/12238.json"
+    },
+    {
+      "chain": "Terra Classic",
+      "proposal": 12239,
+      "rating": "SNIFF TEST",
+      "file": "terra-classic/12239.json"
     },
     {
       "chain": "Terra",
