@@ -4,7 +4,7 @@
   "rating": "SNIFF TEST",
   "reason": "Handoff checks out and it's the #12229 operator's new key, but Igor still hasn't said who holds the Ethereum Safe",
   "voting_ends": "2026-12-04T09:04-06:00",
-  "full_report": "",
+  "full_report": "https://x.com/i/status/2127835624245776523",
   "vote": {
     "option": "YES",
     "tx": "E5A650C4AEFF11E872AB3510CDA6FAA8C6FA928B665AA08CB3FA43B12A184658",
